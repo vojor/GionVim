@@ -23,6 +23,7 @@ return {
                     "json5",
                     "lua",
                     "luadoc",
+                    "make",
                     "markdown",
                     "markdown_inline",
                     "python",
