@@ -40,7 +40,6 @@ return {
             nearest_float_when = "always",
         },
         config = function(_, opts)
-            -- require("scrollbar.handlers.search").setup(opts)
             require("hlslens").setup(opts)
             vim.keymap.set("n", "<leader>hg", "<cmd>HlSearchLensToggle<CR>", { desc = "Toggle Hlslens" })
             vim.keymap.set({ "n", "x" }, "<leader>hl", function()
