@@ -39,7 +39,6 @@ require("lazy").setup({
         { import = "gionvim.plugins.extras.diagnostics.tiny" }, -- Tiny diagnostics and code action
         -- editor
         { import = "gionvim.plugins.extras.editor.autotools" }, -- Auto pairs and save
-        { import = "gionvim.plugins.extras.editor.multicursor" }, -- Multiple cursor
         { import = "gionvim.plugins.extras.editor.replacer" }, -- Factor replace
         { import = "gionvim.plugins.extras.editor.surround" }, -- Tackle surround
         -- elevate
@@ -53,14 +52,12 @@ require("lazy").setup({
         -- lsp
         -- -- lang extension
         { import = "gionvim.plugins.extras.langext.clangd" }, -- C and C++
-        { import = "gionvim.plugins.extras.langext.java" }, -- Java
         { import = "gionvim.plugins.extras.langext.markdown" }, -- Markdown
         { import = "gionvim.plugins.extras.langext.pyvenv" }, -- Python
         { import = "gionvim.plugins.extras.langext.typescript" }, -- Javascript and Typescript
         -- -- rise capacity
         { import = "gionvim.plugins.extras.boast.dropbar" }, -- Code navigate
         { import = "gionvim.plugins.extras.boast.fidget" }, -- Progress prompt
-        { import = "gionvim.plugins.extras.boast.garbage" }, -- Disable unfocused serve
         { import = "gionvim.plugins.extras.boast.increname" }, -- Timely feedback rename
         { import = "gionvim.plugins.extras.boast.lspsaga" }, -- Strengthen LSP experience
         -- treesitter
@@ -73,11 +70,9 @@ require("lazy").setup({
         { import = "gionvim.plugins.extras.ui.colorizer" }, -- Exhibit hexadecimal colors
         { import = "gionvim.plugins.extras.ui.edgy" }, -- Predefined layout
         { import = "gionvim.plugins.extras.ui.glimmer" }, -- smooth animate
-        { import = "gionvim.plugins.extras.ui.hlslens" }, -- Highlight entries during search
         { import = "gionvim.plugins.extras.ui.rainbow" }, -- Rainbow brackets
         -- utils
         { import = "gionvim.plugins.extras.utils.chainsaw" }, -- Add log discourse
-        { import = "gionvim.plugins.extras.utils.rest" }, -- Http client
     },
     defaults = { version = false },
     install = { colorscheme = { "tokyonight", "habamax" } },
